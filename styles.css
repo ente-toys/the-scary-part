@@ -262,10 +262,9 @@ a {
 
 .actions {
   margin-top: 14px;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px;
-  width: min(320px, 100%);
+  display: flex;
+  justify-content: center;
+  width: 100%;
   margin-inline: auto;
 }
 
@@ -408,13 +407,18 @@ a {
   border-radius: 36px;
   background: rgba(255, 255, 255, 0.03);
   padding: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .share-brand {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   margin-bottom: 24px;
+  width: 100%;
+  text-align: center;
 }
 
 .share-brand-name {
@@ -434,6 +438,8 @@ a {
   display: flex;
   gap: 22px;
   align-items: center;
+  justify-content: center;
+  width: min(920px, 100%);
 }
 
 .share-top-card img {
@@ -453,6 +459,7 @@ a {
 .share-facts {
   margin-top: 18px;
   padding: 24px 30px;
+  width: min(1180px, 100%);
 }
 
 .share-fact-row {
@@ -668,9 +675,7 @@ a {
   }
 
   .actions {
-    width: min(260px, 100%);
     margin-top: 12px;
-    gap: 6px;
   }
 
   .action-button {
