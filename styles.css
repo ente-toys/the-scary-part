@@ -564,6 +564,12 @@ a {
 }
 
 @media (max-width: 520px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
   .app-shell {
     width: min(100%, calc(100% - 16px));
     padding: 8px 0 18px;
@@ -655,10 +661,6 @@ a {
     font-size: 0.64rem;
   }
 
-  .fact-arrow {
-    font-size: 0.78rem;
-  }
-
   .fact-text {
     margin-top: 8px;
     font-size: 0.82rem;
@@ -693,7 +695,10 @@ a {
   }
 
   .ticker-shell-full {
-    padding: 0 8px 28px;
+    width: min(100%, calc(100% - 16px));
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 0 28px;
   }
 
   .ticker-track {
