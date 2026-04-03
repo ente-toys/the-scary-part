@@ -23,6 +23,7 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  overflow-x: hidden;
 }
 
 button,
@@ -31,19 +32,19 @@ a {
 }
 
 .app-shell {
-  width: min(980px, 100%);
+  width: min(860px, calc(100% - 24px));
   margin: 0 auto;
-  padding: 16px 12px 24px;
+  padding: 16px 0 24px;
 }
 
 .hero {
-  margin-top: 28px;
+  margin-top: 20px;
   text-align: center;
 }
 
 .hero-title {
   margin: 0;
-  font-size: clamp(2.3rem, 11vw, 4.4rem);
+  font-size: clamp(2.05rem, 8vw, 3.7rem);
   line-height: 0.92;
   letter-spacing: -0.08em;
   font-weight: 600;
@@ -61,13 +62,13 @@ a {
 
 .hero-icon {
   display: block;
-  height: 72px;
+  height: 64px;
   width: auto;
-  margin: 20px auto 0;
+  margin: 18px auto 0;
 }
 
 .toy-by {
-  margin-top: 24px;
+  margin-top: 18px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -89,7 +90,7 @@ a {
 }
 
 .card-wrap {
-  margin-top: 22px;
+  margin-top: 18px;
   display: grid;
   gap: 10px;
 }
@@ -214,7 +215,7 @@ a {
 
 .fact-row {
   display: block;
-  padding: 20px 0;
+  padding: 18px 0;
   text-decoration: none;
   color: inherit;
 }
@@ -248,8 +249,8 @@ a {
 
 .fact-text {
   margin: 14px 0 0;
-  font-size: 1rem;
-  line-height: 1.55;
+  font-size: 0.95rem;
+  line-height: 1.48;
   color: #fff;
   letter-spacing: -0.03em;
 }
@@ -262,7 +263,7 @@ a {
 }
 
 .actions {
-  margin-top: 18px;
+  margin-top: 16px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
@@ -313,7 +314,7 @@ a {
 }
 
 .ticker-shell {
-  margin-top: 24px;
+  margin-top: 18px;
   overflow: hidden;
 }
 
@@ -516,20 +517,21 @@ a {
 
 @media (min-width: 768px) {
   .app-shell {
-    padding: 16px 16px 28px;
+    width: min(820px, calc(100% - 48px));
+    padding: 16px 0 28px;
   }
 
   .hero {
-    margin-top: 40px;
+    margin-top: 28px;
   }
 
   .hero-icon {
-    height: 88px;
-    margin-top: 24px;
+    height: 72px;
+    margin-top: 20px;
   }
 
   .toy-by {
-    margin-top: 28px;
+    margin-top: 18px;
   }
 
   .toy-by span {
@@ -541,8 +543,8 @@ a {
   }
 
   .card-wrap {
-    margin-top: 24px;
-    gap: 14px;
+    margin-top: 20px;
+    gap: 12px;
   }
 
   .selected-app-button {
@@ -555,20 +557,20 @@ a {
   }
 
   .facts-card {
-    padding: 12px 18px;
+    padding: 10px 16px;
   }
 
   .fact-row {
-    padding: 24px 0;
+    padding: 18px 0;
   }
 
   .fact-text {
-    font-size: 1.15rem;
-    line-height: 1.7;
+    font-size: 0.98rem;
+    line-height: 1.55;
   }
 
   .actions {
-    margin-top: 22px;
+    margin-top: 16px;
     display: flex;
     justify-content: center;
     width: 100%;
@@ -580,7 +582,7 @@ a {
   }
 
   .ticker-shell {
-    margin-top: 28px;
+    margin-top: 18px;
   }
 
   .ticker-item {
