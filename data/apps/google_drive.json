@@ -9,28 +9,32 @@
   },
   "facts": [
     {
-      "tag": "Terms",
-      "highlight": "agreeing to Google Terms",
-      "text": "Google Drive says using Drive means agreeing to Google Terms, and work or school accounts may also be governed by an organization agreement.",
-      "cite": "Google Drive Terms of Service page"
-    },
-    {
       "tag": "Processing",
       "highlight": "uses your content",
       "text": "Google says Drive uses your content for spam filtering, virus detection, malware protection, and file search.",
-      "cite": "Drive uses data to improve your experience"
+      "cite": "Google Drive Help · How Google uses Drive data",
+      "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en"
     },
     {
       "tag": "Search",
       "highlight": "stores Drive search queries",
       "text": "Google says it stores Drive search queries so it can show recent searches and speed up search in Drive.",
-      "cite": "Control your search history"
+      "cite": "Google Drive Help · How Google uses Drive data",
+      "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en"
     },
     {
-      "tag": "Enforcement",
-      "highlight": "access can be blocked",
-      "text": "For work or school accounts, Google says shared files can be automatically evaluated and access can be blocked for safety or policy reasons.",
-      "cite": "Learn how we help keep Google Drive secure + Acceptable Use enforcement notes"
+      "tag": "Admin logs",
+      "highlight": "review logs of actions Google took when accessing content",
+      "text": "For work or school accounts, Google says your organization can review logs of actions Google took when accessing your content.",
+      "cite": "Google Drive Help · How Google uses Drive data",
+      "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en"
+    },
+    {
+      "tag": "Analytics",
+      "highlight": "performance data and crash analytics",
+      "text": "Google says Drive also collects performance data and crash analytics to analyze issues, prevent abuse, and improve services.",
+      "cite": "Google Drive Help · How Google uses Drive data",
+      "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en"
     }
   ]
 }

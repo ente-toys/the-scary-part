@@ -3,34 +3,38 @@
 // Regenerate with: node scripts/build-data.mjs
 window.SCARY_APPS = [
   {
-    "id": "whatsapp",
-    "name": "WhatsApp",
-    "icon": "./assets/app-logos/whatsapp.jpg",
-    "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy",
+    "id": "chrome",
+    "name": "Chrome",
+    "icon": "./assets/app-logos/chrome.jpg",
+    "sourceUrl": "https://support.google.com/chrome/answer/165139?hl=en",
     "facts": [
       {
-        "tag": "Identity",
-        "highlight": "mobile phone number",
-        "text": "WhatsApp says you must provide your mobile phone number to create an account.",
-        "cite": "WhatsApp Privacy Policy · Information We Collect / Information You Provide · lines 65-67"
+        "tag": "Account",
+        "highlight": "passwords, payment methods, addresses, and more",
+        "text": "Chrome says signing in can save passwords, payment methods, addresses, phone numbers, settings, extensions, and web apps to your Google Account.",
+        "cite": "Chrome Help · Sign in and sync in Chrome",
+        "sourceUrl": "https://support.google.com/chrome/answer/165139?hl=en"
       },
       {
-        "tag": "Contacts",
-        "highlight": "contacts and contact lists",
-        "text": "If you use contact-upload features, WhatsApp may collect your contacts and contact lists.",
-        "cite": "WhatsApp Privacy Policy · Information You Provide · lines 76-84"
+        "tag": "Sync",
+        "highlight": "tabs and browsing history",
+        "text": "Chrome says syncing can save tabs and browsing history directly to your Google Account across devices.",
+        "cite": "Chrome Help · Sign in and sync in Chrome",
+        "sourceUrl": "https://support.google.com/chrome/answer/165139?hl=en"
       },
       {
-        "tag": "Messages",
-        "highlight": "up to 30 days",
-        "text": "Undelivered messages can stay encrypted on WhatsApp servers for up to 30 days.",
-        "cite": "WhatsApp Privacy Policy · Your Messages / Undelivered Messages · lines 72-75"
+        "tag": "Auto sign-in",
+        "highlight": "automatically sign you in",
+        "text": "Chrome can automatically sign you in when you sign in to Gmail, YouTube, Search, or other Google services.",
+        "cite": "Chrome Help · Sign in to Chrome",
+        "sourceUrl": "https://support.google.com/chrome/answer/185277?hl=en"
       },
       {
-        "tag": "Meta",
-        "highlight": "shares information with Meta Companies",
-        "text": "WhatsApp says it shares information with Meta Companies and may disable or suspend accounts for policy violations.",
-        "cite": "WhatsApp Privacy Policy line 50 + WhatsApp Terms of Service lines 69-70, 91-92"
+        "tag": "Linked data",
+        "highlight": "shared across linked services",
+        "text": "Google says personal data about your interactions with linked services can be shared across linked Google services, including searches, videos watched, apps installed, and device info.",
+        "cite": "Google Help · About your linked services in Google",
+        "sourceUrl": "https://support.google.com/chrome/answer/14202510?hl=en"
       }
     ]
   },
@@ -44,57 +48,29 @@ window.SCARY_APPS = [
         "tag": "Search",
         "highlight": "stores your search queries",
         "text": "Gmail says it stores your search queries so it can show recent searches.",
-        "cite": "Gmail Help · Control your search history · lines 75-77"
+        "cite": "Gmail Help · Control your search history",
+        "sourceUrl": "https://support.google.com/mail/answer/10434152?hl=en"
       },
       {
         "tag": "Audio",
         "highlight": "collects audio",
         "text": "Gmail says it also collects audio when you use voice search.",
-        "cite": "Gmail Help · Control your search history · lines 75-77"
+        "cite": "Gmail Help · Control your search history",
+        "sourceUrl": "https://support.google.com/mail/answer/10434152?hl=en"
       },
       {
-        "tag": "Content",
-        "highlight": "use your content and activity",
-        "text": "When smart features are on, Gmail can use your content and activity for Smart Compose and Smart Reply.",
-        "cite": "Gmail Help · Smart Features and Personalization · lines 65-69"
+        "tag": "Inbox",
+        "highlight": "your email content, chats, and video content",
+        "text": "With smart features on, Gmail says it uses your email content, chats, and video content for things like Smart Compose, package tracking, and inbox categories.",
+        "cite": "Gmail Help · Smart features in Gmail, Chat, and Meet",
+        "sourceUrl": "https://support.google.com/mail/answer/10434152?hl=en"
       },
       {
-        "tag": "Account",
-        "highlight": "suspend your access or delete your Google Account",
-        "text": "Google says it can suspend your access or delete your Google Account for material or repeated breaches.",
-        "cite": "Google Terms of Service · Suspending or terminating access · lines 318-324"
-      }
-    ]
-  },
-  {
-    "id": "chrome",
-    "name": "Chrome",
-    "icon": "./assets/app-logos/chrome.jpg",
-    "sourceUrl": "https://support.google.com/chrome/answer/14202510?hl=en",
-    "facts": [
-      {
-        "tag": "Sign-in",
-        "highlight": "automatically sign you in",
-        "text": "Chrome can automatically sign you in when you sign in to a Google service such as Gmail.",
-        "cite": "Chrome Help · Browser sign-in settings"
-      },
-      {
-        "tag": "Sync",
-        "highlight": "sync browser information directly to their Google Account",
-        "text": "Chrome says users can sync browser information directly to their Google Account.",
-        "cite": "Chrome Help · Browser sign-in settings"
-      },
-      {
-        "tag": "Linked",
-        "highlight": "linked with other Google services that share data",
-        "text": "Google says Chrome is one of the services that can be linked with other Google services that share data.",
-        "cite": "Google Help · About DMA & your linked services"
-      },
-      {
-        "tag": "Inference",
-        "highlight": "part of a wider Google service graph",
-        "text": "Inference: Chrome is not just a browser layer. It can become part of a wider Google service graph.",
-        "cite": "Based on official linked-services and sign-in help pages"
+        "tag": "Cross-app",
+        "highlight": "smart features in other Google products",
+        "text": "Gmail says your data can also power smart features in other Google products, like showing restaurant reservations and travel plans in Maps and Assistant.",
+        "cite": "Gmail Help · Smart features in other Google products",
+        "sourceUrl": "https://support.google.com/mail/answer/10434152?hl=en"
       }
     ]
   },
@@ -105,28 +81,32 @@ window.SCARY_APPS = [
     "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en",
     "facts": [
       {
-        "tag": "Terms",
-        "highlight": "agreeing to Google Terms",
-        "text": "Google Drive says using Drive means agreeing to Google Terms, and work or school accounts may also be governed by an organization agreement.",
-        "cite": "Google Drive Terms of Service page"
-      },
-      {
         "tag": "Processing",
         "highlight": "uses your content",
         "text": "Google says Drive uses your content for spam filtering, virus detection, malware protection, and file search.",
-        "cite": "Drive uses data to improve your experience"
+        "cite": "Google Drive Help · How Google uses Drive data",
+        "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en"
       },
       {
         "tag": "Search",
         "highlight": "stores Drive search queries",
         "text": "Google says it stores Drive search queries so it can show recent searches and speed up search in Drive.",
-        "cite": "Control your search history"
+        "cite": "Google Drive Help · How Google uses Drive data",
+        "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en"
       },
       {
-        "tag": "Enforcement",
-        "highlight": "access can be blocked",
-        "text": "For work or school accounts, Google says shared files can be automatically evaluated and access can be blocked for safety or policy reasons.",
-        "cite": "Learn how we help keep Google Drive secure + Acceptable Use enforcement notes"
+        "tag": "Admin logs",
+        "highlight": "review logs of actions Google took when accessing content",
+        "text": "For work or school accounts, Google says your organization can review logs of actions Google took when accessing your content.",
+        "cite": "Google Drive Help · How Google uses Drive data",
+        "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en"
+      },
+      {
+        "tag": "Analytics",
+        "highlight": "performance data and crash analytics",
+        "text": "Google says Drive also collects performance data and crash analytics to analyze issues, prevent abuse, and improve services.",
+        "cite": "Google Drive Help · How Google uses Drive data",
+        "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en"
       }
     ]
   },
@@ -140,25 +120,65 @@ window.SCARY_APPS = [
         "tag": "Risk",
         "highlight": "you use Maps at your own risk",
         "text": "Google says map data, traffic, and directions can differ from actual conditions, and you use Maps at your own risk.",
-        "cite": "Google Maps Additional Terms · Section 3 · line 39"
+        "cite": "Google Maps Additional Terms",
+        "sourceUrl": "https://www.google.com/help/terms_maps/"
       },
       {
         "tag": "Location",
-        "highlight": "GPS, IP address, nearby devices",
-        "text": "Google says it can use GPS, IP address, nearby devices, searches, and places you label like home or work to build location features.",
-        "cite": "Google Privacy Policy · Your location information · lines 141-153"
+        "highlight": "GPS, sensor data, IP address, and places like home or work",
+        "text": "Google says it can use GPS, sensor data, your IP address, searches, and places you label like home or work to estimate location.",
+        "cite": "Google Privacy Policy · Your location information",
+        "sourceUrl": "https://policies.google.com/privacy?hl=en-US"
       },
       {
         "tag": "Ads",
-        "highlight": "ads based on your location",
-        "text": "Google says your location information can be used for search results near you and ads based on your location.",
-        "cite": "Google Privacy Policy · Your location information · lines 141-153"
+        "highlight": "ads based on your current location and home and work",
+        "text": "Google says ads can be based on your current location, your previous activity on Google sites and apps, and places you label like home and work.",
+        "cite": "Google Privacy Policy · Ads based on places you've been",
+        "sourceUrl": "https://policies.google.com/technologies/location-data?hl=en-US"
       },
       {
-        "tag": "Inference",
-        "highlight": "routine and movement profile",
-        "text": "Inference: home and work labels plus Timeline can turn Maps into a routine and movement profile.",
-        "cite": "Based on Google Privacy Policy lines 145-153"
+        "tag": "Nearby signals",
+        "highlight": "Wi-Fi access points, cell towers, and Bluetooth-enabled devices",
+        "text": "If location services are on, Google says your device may send nearby Wi-Fi access points, cell towers, and Bluetooth-enabled device signals to help determine location.",
+        "cite": "Google Privacy Policy · Location info from devices",
+        "sourceUrl": "https://policies.google.com/privacy?hl=en-US"
+      }
+    ]
+  },
+  {
+    "id": "whatsapp",
+    "name": "WhatsApp",
+    "icon": "./assets/app-logos/whatsapp.jpg",
+    "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy",
+    "facts": [
+      {
+        "tag": "Identity",
+        "highlight": "mobile phone number",
+        "text": "WhatsApp says you must provide your mobile phone number to create an account.",
+        "cite": "WhatsApp Privacy Policy · Information We Collect / Information You Provide",
+        "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy"
+      },
+      {
+        "tag": "Location",
+        "highlight": "estimate your general location",
+        "text": "Even if you never use live location, WhatsApp says it uses your IP address and phone number area code to estimate your general location.",
+        "cite": "WhatsApp Privacy Policy · Information We Collect / Location Information",
+        "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy"
+      },
+      {
+        "tag": "Device",
+        "highlight": "identifiers unique to Meta Company Products",
+        "text": "WhatsApp says it collects device details like battery level, signal strength, IP address, and identifiers unique to Meta Company Products tied to the same device or account.",
+        "cite": "WhatsApp Privacy Policy · Information We Collect / Device And Connection Information",
+        "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy"
+      },
+      {
+        "tag": "Business",
+        "highlight": "send, store, read, manage, or otherwise process",
+        "text": "If you message a business, WhatsApp says third-party providers, including Meta, may be able to send, store, read, manage, or otherwise process those chats for that business.",
+        "cite": "WhatsApp Privacy Policy · Messaging Businesses",
+        "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy"
       }
     ]
   },
@@ -172,25 +192,29 @@ window.SCARY_APPS = [
         "tag": "Licence",
         "highlight": "worldwide, royalty-free, transferable, sublicensable licence",
         "text": "Uploading gives YouTube a worldwide, royalty-free, transferable, sublicensable licence to use your content.",
-        "cite": "YouTube Terms of Service · Licence to YouTube · lines 136-138"
+        "cite": "YouTube Terms of Service · Licence to YouTube",
+        "sourceUrl": "https://www.youtube.com/t/terms"
+      },
+      {
+        "tag": "Monetization",
+        "highlight": "right to monetize your Content",
+        "text": "YouTube says it has the right to monetize your content on the service, and this agreement does not entitle you to any payment.",
+        "cite": "YouTube Terms of Service · Licence to YouTube",
+        "sourceUrl": "https://www.youtube.com/t/terms"
       },
       {
         "tag": "Analysis",
         "highlight": "automated systems analyze uploaded content",
         "text": "YouTube says automated systems analyze uploaded content to detect infringement, spam, malware, and illegal content.",
-        "cite": "YouTube Terms of Service · Uploading Content · line 132"
-      },
-      {
-        "tag": "Removal",
-        "highlight": "remove content",
-        "text": "YouTube can remove content if it reasonably believes the content breaches the agreement or may cause harm.",
-        "cite": "YouTube Terms of Service · Removal of Content By YouTube · lines 150-156"
+        "cite": "YouTube Terms of Service · Uploading Content",
+        "sourceUrl": "https://www.youtube.com/t/terms"
       },
       {
         "tag": "Strikes",
-        "highlight": "permanently remove your channel",
-        "text": "YouTube says strikes can permanently remove your channel, and repeated breaches can suspend or terminate your Google account access.",
-        "cite": "YouTube Terms of Service · Strikes and termination · lines 156-169"
+        "highlight": "permanent removal of your channel",
+        "text": "YouTube says Community Guidelines strikes can lead to the permanent removal of your channel, and it may suspend or terminate your access if it believes there is liability or harm.",
+        "cite": "YouTube Terms of Service · Community Guidelines Strikes + Terminations and Suspensions",
+        "sourceUrl": "https://www.youtube.com/t/terms"
       }
     ]
   }

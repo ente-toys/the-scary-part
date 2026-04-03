@@ -35,6 +35,7 @@ function normalizeRuntimeApp(source) {
         highlight: fact.highlight ?? "",
         text: fact.text,
         cite: fact.cite ?? "",
+        sourceUrl: fact.sourceUrl ?? source.termsUrl,
       };
     }),
   };

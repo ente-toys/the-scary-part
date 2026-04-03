@@ -81,7 +81,7 @@ function buildFactsMarkup(app) {
   return app.facts
     .map(
       (fact) => `
-        <a class="fact-row" href="${app.sourceUrl}" target="_blank" rel="noreferrer">
+        <a class="fact-row" href="${escapeHtml(fact.sourceUrl || app.sourceUrl)}" target="_blank" rel="noreferrer">
           <div class="fact-top">
             <div class="fact-tag">${escapeHtml(fact.tag)}</div>
             <div class="fact-arrow">↗</div>

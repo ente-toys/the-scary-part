@@ -12,25 +12,29 @@
       "tag": "Identity",
       "highlight": "mobile phone number",
       "text": "WhatsApp says you must provide your mobile phone number to create an account.",
-      "cite": "WhatsApp Privacy Policy · Information We Collect / Information You Provide · lines 65-67"
+      "cite": "WhatsApp Privacy Policy · Information We Collect / Information You Provide",
+      "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy"
     },
     {
-      "tag": "Contacts",
-      "highlight": "contacts and contact lists",
-      "text": "If you use contact-upload features, WhatsApp may collect your contacts and contact lists.",
-      "cite": "WhatsApp Privacy Policy · Information You Provide · lines 76-84"
+      "tag": "Location",
+      "highlight": "estimate your general location",
+      "text": "Even if you never use live location, WhatsApp says it uses your IP address and phone number area code to estimate your general location.",
+      "cite": "WhatsApp Privacy Policy · Information We Collect / Location Information",
+      "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy"
     },
     {
-      "tag": "Messages",
-      "highlight": "up to 30 days",
-      "text": "Undelivered messages can stay encrypted on WhatsApp servers for up to 30 days.",
-      "cite": "WhatsApp Privacy Policy · Your Messages / Undelivered Messages · lines 72-75"
+      "tag": "Device",
+      "highlight": "identifiers unique to Meta Company Products",
+      "text": "WhatsApp says it collects device details like battery level, signal strength, IP address, and identifiers unique to Meta Company Products tied to the same device or account.",
+      "cite": "WhatsApp Privacy Policy · Information We Collect / Device And Connection Information",
+      "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy"
     },
     {
-      "tag": "Meta",
-      "highlight": "shares information with Meta Companies",
-      "text": "WhatsApp says it shares information with Meta Companies and may disable or suspend accounts for policy violations.",
-      "cite": "WhatsApp Privacy Policy line 50 + WhatsApp Terms of Service lines 69-70, 91-92"
+      "tag": "Business",
+      "highlight": "send, store, read, manage, or otherwise process",
+      "text": "If you message a business, WhatsApp says third-party providers, including Meta, may be able to send, store, read, manage, or otherwise process those chats for that business.",
+      "cite": "WhatsApp Privacy Policy · Messaging Businesses",
+      "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy"
     }
   ]
 }

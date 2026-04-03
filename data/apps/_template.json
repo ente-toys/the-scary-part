@@ -12,25 +12,29 @@
       "tag": "Short label",
       "highlight": "key phrase to underline",
       "text": "One short scary sentence written in plain English.",
-      "cite": "Exact citation, clause, or section reference."
+      "cite": "Exact citation, clause, or section reference.",
+      "sourceUrl": "https://example.com/exact-source-page"
     },
     {
       "tag": "Short label",
       "highlight": "key phrase to underline",
       "text": "Second short scary sentence written in plain English.",
-      "cite": "Exact citation, clause, or section reference."
+      "cite": "Exact citation, clause, or section reference.",
+      "sourceUrl": "https://example.com/exact-source-page"
     },
     {
       "tag": "Short label",
       "highlight": "key phrase to underline",
       "text": "Third short scary sentence written in plain English.",
-      "cite": "Exact citation, clause, or section reference."
+      "cite": "Exact citation, clause, or section reference.",
+      "sourceUrl": "https://example.com/exact-source-page"
     },
     {
       "tag": "Short label",
       "highlight": "key phrase to underline",
       "text": "Fourth short scary sentence written in plain English.",
-      "cite": "Exact citation, clause, or section reference."
+      "cite": "Exact citation, clause, or section reference.",
+      "sourceUrl": "https://example.com/exact-source-page"
     }
   ]
 }

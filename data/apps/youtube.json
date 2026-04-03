@@ -12,25 +12,29 @@
       "tag": "Licence",
       "highlight": "worldwide, royalty-free, transferable, sublicensable licence",
       "text": "Uploading gives YouTube a worldwide, royalty-free, transferable, sublicensable licence to use your content.",
-      "cite": "YouTube Terms of Service · Licence to YouTube · lines 136-138"
+      "cite": "YouTube Terms of Service · Licence to YouTube",
+      "sourceUrl": "https://www.youtube.com/t/terms"
+    },
+    {
+      "tag": "Monetization",
+      "highlight": "right to monetize your Content",
+      "text": "YouTube says it has the right to monetize your content on the service, and this agreement does not entitle you to any payment.",
+      "cite": "YouTube Terms of Service · Licence to YouTube",
+      "sourceUrl": "https://www.youtube.com/t/terms"
     },
     {
       "tag": "Analysis",
       "highlight": "automated systems analyze uploaded content",
       "text": "YouTube says automated systems analyze uploaded content to detect infringement, spam, malware, and illegal content.",
-      "cite": "YouTube Terms of Service · Uploading Content · line 132"
-    },
-    {
-      "tag": "Removal",
-      "highlight": "remove content",
-      "text": "YouTube can remove content if it reasonably believes the content breaches the agreement or may cause harm.",
-      "cite": "YouTube Terms of Service · Removal of Content By YouTube · lines 150-156"
+      "cite": "YouTube Terms of Service · Uploading Content",
+      "sourceUrl": "https://www.youtube.com/t/terms"
     },
     {
       "tag": "Strikes",
-      "highlight": "permanently remove your channel",
-      "text": "YouTube says strikes can permanently remove your channel, and repeated breaches can suspend or terminate your Google account access.",
-      "cite": "YouTube Terms of Service · Strikes and termination · lines 156-169"
+      "highlight": "permanent removal of your channel",
+      "text": "YouTube says Community Guidelines strikes can lead to the permanent removal of your channel, and it may suspend or terminate your access if it believes there is liability or harm.",
+      "cite": "YouTube Terms of Service · Community Guidelines Strikes + Terminations and Suspensions",
+      "sourceUrl": "https://www.youtube.com/t/terms"
     }
   ]
 }

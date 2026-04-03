@@ -12,25 +12,29 @@
       "tag": "Search",
       "highlight": "stores your search queries",
       "text": "Gmail says it stores your search queries so it can show recent searches.",
-      "cite": "Gmail Help · Control your search history · lines 75-77"
+      "cite": "Gmail Help · Control your search history",
+      "sourceUrl": "https://support.google.com/mail/answer/10434152?hl=en"
     },
     {
       "tag": "Audio",
       "highlight": "collects audio",
       "text": "Gmail says it also collects audio when you use voice search.",
-      "cite": "Gmail Help · Control your search history · lines 75-77"
+      "cite": "Gmail Help · Control your search history",
+      "sourceUrl": "https://support.google.com/mail/answer/10434152?hl=en"
     },
     {
-      "tag": "Content",
-      "highlight": "use your content and activity",
-      "text": "When smart features are on, Gmail can use your content and activity for Smart Compose and Smart Reply.",
-      "cite": "Gmail Help · Smart Features and Personalization · lines 65-69"
+      "tag": "Inbox",
+      "highlight": "your email content, chats, and video content",
+      "text": "With smart features on, Gmail says it uses your email content, chats, and video content for things like Smart Compose, package tracking, and inbox categories.",
+      "cite": "Gmail Help · Smart features in Gmail, Chat, and Meet",
+      "sourceUrl": "https://support.google.com/mail/answer/10434152?hl=en"
     },
     {
-      "tag": "Account",
-      "highlight": "suspend your access or delete your Google Account",
-      "text": "Google says it can suspend your access or delete your Google Account for material or repeated breaches.",
-      "cite": "Google Terms of Service · Suspending or terminating access · lines 318-324"
+      "tag": "Cross-app",
+      "highlight": "smart features in other Google products",
+      "text": "Gmail says your data can also power smart features in other Google products, like showing restaurant reservations and travel plans in Maps and Assistant.",
+      "cite": "Gmail Help · Smart features in other Google products",
+      "sourceUrl": "https://support.google.com/mail/answer/10434152?hl=en"
     }
   ]
 }

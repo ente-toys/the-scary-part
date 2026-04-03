@@ -12,25 +12,29 @@
       "tag": "Risk",
       "highlight": "you use Maps at your own risk",
       "text": "Google says map data, traffic, and directions can differ from actual conditions, and you use Maps at your own risk.",
-      "cite": "Google Maps Additional Terms · Section 3 · line 39"
+      "cite": "Google Maps Additional Terms",
+      "sourceUrl": "https://www.google.com/help/terms_maps/"
     },
     {
       "tag": "Location",
-      "highlight": "GPS, IP address, nearby devices",
-      "text": "Google says it can use GPS, IP address, nearby devices, searches, and places you label like home or work to build location features.",
-      "cite": "Google Privacy Policy · Your location information · lines 141-153"
+      "highlight": "GPS, sensor data, IP address, and places like home or work",
+      "text": "Google says it can use GPS, sensor data, your IP address, searches, and places you label like home or work to estimate location.",
+      "cite": "Google Privacy Policy · Your location information",
+      "sourceUrl": "https://policies.google.com/privacy?hl=en-US"
     },
     {
       "tag": "Ads",
-      "highlight": "ads based on your location",
-      "text": "Google says your location information can be used for search results near you and ads based on your location.",
-      "cite": "Google Privacy Policy · Your location information · lines 141-153"
+      "highlight": "ads based on your current location and home and work",
+      "text": "Google says ads can be based on your current location, your previous activity on Google sites and apps, and places you label like home and work.",
+      "cite": "Google Privacy Policy · Ads based on places you've been",
+      "sourceUrl": "https://policies.google.com/technologies/location-data?hl=en-US"
     },
     {
-      "tag": "Inference",
-      "highlight": "routine and movement profile",
-      "text": "Inference: home and work labels plus Timeline can turn Maps into a routine and movement profile.",
-      "cite": "Based on Google Privacy Policy lines 145-153"
+      "tag": "Nearby signals",
+      "highlight": "Wi-Fi access points, cell towers, and Bluetooth-enabled devices",
+      "text": "If location services are on, Google says your device may send nearby Wi-Fi access points, cell towers, and Bluetooth-enabled device signals to help determine location.",
+      "cite": "Google Privacy Policy · Location info from devices",
+      "sourceUrl": "https://policies.google.com/privacy?hl=en-US"
     }
   ]
 }

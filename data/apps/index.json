@@ -1,8 +1,8 @@
 [
-  "whatsapp.json",
-  "gmail.json",
   "chrome.json",
+  "gmail.json",
   "google_drive.json",
   "google_maps.json",
+  "whatsapp.json",
   "youtube.json"
 ]

@@ -18,4 +18,5 @@ This site accepts app and website T&C submissions through pull requests.
 - Keep each scary point short and specific.
 - Put the most attention-grabbing phrase in `highlight`.
 - Every fact should include a real citation in `cite`.
+- Add `sourceUrl` to each fact when different facts come from different official pages.
 - Keep icon paths relative to the project root, for example `assets/app-logos/notion.png`.
