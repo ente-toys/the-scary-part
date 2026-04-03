@@ -11,7 +11,7 @@ Static site for surfacing the most attention-grabbing parts of big-tech terms an
 - `app.js`
   App state, rendering, share, and download logic.
 - `data/apps/*.json`
-  Source files for app facts and metadata.
+  Source files for app facts and metadata using the simple `name / slug / icon / terms / facts` format.
 - `data/apps/index.json`
   Ordered list of source files.
 - `data/scary-apps.js`

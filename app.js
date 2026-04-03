@@ -9,7 +9,6 @@ const els = {
   topAppRail: document.getElementById("top-app-rail"),
   factsCard: document.getElementById("facts-card"),
   tickerTrack: document.getElementById("ticker-track"),
-  shareButton: document.getElementById("share-button"),
   downloadButton: document.getElementById("download-button"),
   shareCard: document.getElementById("share-card"),
 };
@@ -33,11 +32,6 @@ function getCenteredApps() {
     const sourceIndex = (startIndex + index + state.apps.length) % state.apps.length;
     return state.apps[sourceIndex];
   });
-}
-
-function formatShareText(app) {
-  const lines = app.facts.map((fact) => `${fact.tag}: ${fact.text}`);
-  return [`The scary part: ${app.name}`, ...lines, app.sourceUrl].join("\n");
 }
 
 function getExportBaseName(app) {
@@ -84,7 +78,6 @@ function buildFactsMarkup(app) {
         <a class="fact-row" href="${escapeHtml(fact.sourceUrl || app.sourceUrl)}" target="_blank" rel="noreferrer">
           <div class="fact-top">
             <div class="fact-tag">${escapeHtml(fact.tag)}</div>
-            <div class="fact-arrow">↗</div>
           </div>
           <p class="fact-text">${renderHighlightedText(fact.text, fact.highlight)}</p>
         </a>
@@ -220,10 +213,6 @@ function renderShareCard(app) {
           )
           .join("")}
       </div>
-      <div class="share-app-badge">
-        <img src="${escapeHtml(getAppIconSrc(app))}" alt="${escapeHtml(app.name)}" />
-        <span>${escapeHtml(app.name)}</span>
-      </div>
     </div>
   `;
 }
@@ -330,6 +319,25 @@ async function copyTextFallback(text) {
   return copied;
 }
 
+async function waitForImages(root) {
+  const images = Array.from(root.querySelectorAll("img"));
+  if (!images.length) return;
+
+  await Promise.all(
+    images.map((image) => {
+      if (image.complete && image.naturalWidth > 0) {
+        return Promise.resolve();
+      }
+
+      return new Promise((resolve) => {
+        const done = () => resolve();
+        image.addEventListener("load", done, { once: true });
+        image.addEventListener("error", done, { once: true });
+      });
+    }),
+  );
+}
+
 async function createShareBlob() {
   if (!window.html2canvas) {
     return createSvgBlob();
@@ -337,45 +345,42 @@ async function createShareBlob() {
 
   const virtualDiv = document.createElement("div");
   virtualDiv.style.cssText = `
-    position: fixed;
-    left: 0;
+    position: absolute;
+    left: -20000px;
     top: 0;
-    width: 1500px;
-    height: 1500px;
-    clip-path: polygon(0 0, 0 0, 0 0);
+    width: ${EXPORT_SIZE}px;
+    height: ${EXPORT_SIZE}px;
     pointer-events: none;
     background-color: #121212;
     font-family: "JetBrains Mono", monospace;
+    overflow: hidden;
   `;
 
   const clonedCard = els.shareCard.cloneNode(true);
+  clonedCard.style.cssText = `
+    position: relative !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: ${EXPORT_SIZE}px !important;
+    height: ${EXPORT_SIZE}px !important;
+    display: block !important;
+    visibility: visible !important;
+    overflow: hidden !important;
+    background: #121212 !important;
+  `;
   virtualDiv.appendChild(clonedCard);
   document.body.appendChild(virtualDiv);
 
   try {
-    const canvas = await window.html2canvas(virtualDiv, {
+    await waitForImages(clonedCard);
+
+    const canvas = await window.html2canvas(clonedCard, {
       backgroundColor: "#121212",
-      width: 1500,
-      height: 1500,
+      width: EXPORT_SIZE,
+      height: EXPORT_SIZE,
       scale: 1,
       useCORS: true,
       logging: false,
-      onclone: (clonedDoc) => {
-        const clonedShare = clonedDoc.getElementById("share-card");
-        if (clonedShare) {
-          clonedShare.style.cssText = `
-            position: static !important;
-            left: auto !important;
-            top: auto !important;
-            width: 1500px !important;
-            height: 1500px !important;
-            display: block !important;
-            visibility: visible !important;
-            overflow: hidden !important;
-            background: #121212 !important;
-          `;
-        }
-      },
     });
 
     const blob = await new Promise((resolve) => {
@@ -436,46 +441,6 @@ async function downloadCard() {
   URL.revokeObjectURL(link.href);
 }
 
-async function shareCard() {
-  const blob = await rasterizeSvgBlob(await createShareBlob());
-  if (!blob) return "failed";
-
-  const app = getSelectedApp();
-  const text = formatShareText(app);
-  const extension = blob.type === "image/png" ? "png" : "svg";
-  const file = new File([blob], `${getExportBaseName(app)}.${extension}`, {
-    type: blob.type,
-  });
-
-  if (navigator.canShare && navigator.canShare({ files: [file] })) {
-    try {
-      await navigator.share({
-        title: `The scary part: ${app.name}`,
-        text,
-        files: [file],
-      });
-      return "shared";
-    } catch (_error) {
-      // Fall through.
-    }
-  }
-
-  if (navigator.clipboard?.writeText) {
-    try {
-      await navigator.clipboard.writeText(text);
-      return "copied";
-    } catch (_error) {
-      // Fall through.
-    }
-  }
-
-  if (await copyTextFallback(text)) {
-    return "copied";
-  }
-
-  return "failed";
-}
-
 async function init() {
   state.apps = Array.isArray(window.SCARY_APPS)
     ? [...window.SCARY_APPS].sort((left, right) => left.name.localeCompare(right.name))
@@ -499,26 +464,6 @@ async function init() {
       measureFactsCardHeight();
       centerSelectedAppInRail("auto");
     }, 120);
-  });
-
-  els.shareButton.addEventListener("click", async () => {
-    els.shareButton.disabled = true;
-    els.shareButton.querySelector(".action-label").textContent = "EXPORTING...";
-    try {
-      const result = await shareCard();
-      els.shareButton.querySelector(".action-label").textContent =
-        result === "copied" ? "COPIED" : result === "shared" ? "SHARED" : "SHARE";
-      if (result !== "failed") {
-        window.setTimeout(() => {
-          els.shareButton.querySelector(".action-label").textContent = "SHARE";
-        }, 1200);
-      }
-    } finally {
-      els.shareButton.disabled = false;
-      if (els.shareButton.querySelector(".action-label").textContent === "EXPORTING...") {
-        els.shareButton.querySelector(".action-label").textContent = "SHARE";
-      }
-    }
   });
 
   els.downloadButton.addEventListener("click", async () => {

@@ -1,40 +1,33 @@
 {
-  "id": "app-slug",
   "name": "App Name",
-  "websiteUrl": "https://example.com/",
-  "termsUrl": "https://example.com/terms-or-privacy",
-  "icon": {
-    "file": "assets/app-logos/app-slug.jpg",
-    "sourceUrl": "https://example.com/icon-source"
-  },
+  "slug": "app-slug",
+  "icon": "assets/app-logos/app-slug.jpg",
+  "terms": "https://example.com/terms-or-privacy",
+  "website": "https://example.com/",
   "facts": [
     {
       "tag": "Short label",
-      "highlight": "key phrase to underline",
+      "highlight": "key phrase to highlight",
       "text": "One short scary sentence written in plain English.",
-      "cite": "Exact citation, clause, or section reference.",
-      "sourceUrl": "https://example.com/exact-source-page"
+      "cite": "Exact citation, clause, section reference, or official source URL."
     },
     {
       "tag": "Short label",
-      "highlight": "key phrase to underline",
+      "highlight": "key phrase to highlight",
       "text": "Second short scary sentence written in plain English.",
-      "cite": "Exact citation, clause, or section reference.",
-      "sourceUrl": "https://example.com/exact-source-page"
+      "cite": "Exact citation, clause, section reference, or official source URL."
     },
     {
       "tag": "Short label",
-      "highlight": "key phrase to underline",
+      "highlight": "key phrase to highlight",
       "text": "Third short scary sentence written in plain English.",
-      "cite": "Exact citation, clause, or section reference.",
-      "sourceUrl": "https://example.com/exact-source-page"
+      "cite": "Exact citation, clause, section reference, or official source URL."
     },
     {
       "tag": "Short label",
-      "highlight": "key phrase to underline",
+      "highlight": "key phrase to highlight",
       "text": "Fourth short scary sentence written in plain English.",
-      "cite": "Exact citation, clause, or section reference.",
-      "sourceUrl": "https://example.com/exact-source-page"
+      "cite": "Exact citation, clause, section reference, or official source URL."
     }
   ]
 }

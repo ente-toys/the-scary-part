@@ -1,40 +1,33 @@
 {
-  "id": "google_maps",
   "name": "Google Maps",
-  "websiteUrl": "https://www.google.com/maps/",
-  "termsUrl": "https://www.google.com/help/terms_maps/",
-  "icon": {
-    "file": "assets/app-logos/google_maps.jpg",
-    "sourceUrl": "https://www.google.com/maps/"
-  },
+  "slug": "google_maps",
+  "icon": "assets/app-logos/google_maps.jpg",
+  "terms": "https://www.google.com/help/terms_maps/",
+  "website": "https://www.google.com/maps/",
   "facts": [
     {
-      "tag": "Risk",
-      "highlight": "you use Maps at your own risk",
-      "text": "Google says map data, traffic, and directions can differ from actual conditions, and you use Maps at your own risk.",
-      "cite": "Google Maps Additional Terms",
-      "sourceUrl": "https://www.google.com/help/terms_maps/"
+      "tag": "RISK",
+      "highlight": "use Maps at your own risk",
+      "text": "Directions and traffic can be wrong. You use Maps at your own risk.",
+      "cite": "https://www.google.com/help/terms_maps/"
     },
     {
-      "tag": "Location",
+      "tag": "LOCATION",
       "highlight": "GPS, sensor data, IP address, and places like home or work",
-      "text": "Google says it can use GPS, sensor data, your IP address, searches, and places you label like home or work to estimate location.",
-      "cite": "Google Privacy Policy · Your location information",
-      "sourceUrl": "https://policies.google.com/privacy?hl=en-US"
+      "text": "Uses GPS, sensor data, IP address, and home or work labels to estimate location.",
+      "cite": "https://policies.google.com/privacy?hl=en-US"
     },
     {
-      "tag": "Ads",
-      "highlight": "ads based on your current location and home and work",
-      "text": "Google says ads can be based on your current location, your previous activity on Google sites and apps, and places you label like home and work.",
-      "cite": "Google Privacy Policy · Ads based on places you've been",
-      "sourceUrl": "https://policies.google.com/technologies/location-data?hl=en-US"
+      "tag": "ADS",
+      "highlight": "ads based on your current location",
+      "text": "Uses your current location and labeled places to target ads.",
+      "cite": "https://policies.google.com/technologies/location-data?hl=en-US"
     },
     {
-      "tag": "Nearby signals",
-      "highlight": "Wi-Fi access points, cell towers, and Bluetooth-enabled devices",
-      "text": "If location services are on, Google says your device may send nearby Wi-Fi access points, cell towers, and Bluetooth-enabled device signals to help determine location.",
-      "cite": "Google Privacy Policy · Location info from devices",
-      "sourceUrl": "https://policies.google.com/privacy?hl=en-US"
+      "tag": "NEARBY",
+      "highlight": "Wi-Fi, cell tower, and Bluetooth signals",
+      "text": "Uses nearby Wi-Fi, cell tower, and Bluetooth signals.",
+      "cite": "https://policies.google.com/privacy?hl=en-US"
     }
   ]
 }

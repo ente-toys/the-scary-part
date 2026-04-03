@@ -14,28 +14,39 @@ function fail(message) {
 }
 
 function normalizeRuntimeApp(source) {
-  if (!source.id) fail("Missing app id");
-  if (!source.name) fail(`Missing app name for ${source.id}`);
-  if (!source.termsUrl) fail(`Missing termsUrl for ${source.id}`);
-  if (!source.icon?.file) fail(`Missing icon.file for ${source.id}`);
-  if (!Array.isArray(source.facts) || !source.facts.length) fail(`Missing facts for ${source.id}`);
+  const id = source.id ?? source.slug;
+  const termsUrl = source.termsUrl ?? source.terms;
+  const websiteUrl = source.websiteUrl ?? source.website ?? termsUrl;
+  const iconFile = typeof source.icon === "string" ? source.icon : source.icon?.file;
+
+  if (!id) fail("Missing app id or slug");
+  if (!source.name) fail(`Missing app name for ${id}`);
+  if (!termsUrl) fail(`Missing termsUrl or terms for ${id}`);
+  if (!iconFile) fail(`Missing icon file for ${id}`);
+  if (!Array.isArray(source.facts) || !source.facts.length) fail(`Missing facts for ${id}`);
 
   return {
-    id: source.id,
+    id,
     name: source.name,
-    icon: `./${source.icon.file.replace(/^\.?\//, "")}`,
-    sourceUrl: source.termsUrl,
+    icon: `./${iconFile.replace(/^\.?\//, "")}`,
+    sourceUrl: termsUrl,
+    websiteUrl,
     facts: source.facts.map((fact, index) => {
       if (!fact.tag || !fact.text) {
-        fail(`Invalid fact ${index + 1} in ${source.id}`);
+        fail(`Invalid fact ${index + 1} in ${id}`);
       }
+
+      const cite = fact.cite ?? "";
+      const inferredSourceUrl =
+        fact.sourceUrl ??
+        (typeof cite === "string" && /^https?:\/\//.test(cite) ? cite : termsUrl);
 
       return {
         tag: fact.tag,
         highlight: fact.highlight ?? "",
         text: fact.text,
-        cite: fact.cite ?? "",
-        sourceUrl: fact.sourceUrl ?? source.termsUrl,
+        cite,
+        sourceUrl: inferredSourceUrl,
       };
     }),
   };

@@ -1,40 +1,33 @@
 {
-  "id": "youtube",
   "name": "YouTube",
-  "websiteUrl": "https://www.youtube.com/",
-  "termsUrl": "https://www.youtube.com/t/terms",
-  "icon": {
-    "file": "assets/app-logos/youtube.jpg",
-    "sourceUrl": "https://www.youtube.com/"
-  },
+  "slug": "youtube",
+  "icon": "assets/app-logos/youtube.jpg",
+  "terms": "https://www.youtube.com/t/terms",
+  "website": "https://www.youtube.com/",
   "facts": [
     {
-      "tag": "Licence",
+      "tag": "LICENSE",
       "highlight": "worldwide, royalty-free, transferable, sublicensable licence",
       "text": "Uploading gives YouTube a worldwide, royalty-free, transferable, sublicensable licence to use your content.",
-      "cite": "YouTube Terms of Service · Licence to YouTube",
-      "sourceUrl": "https://www.youtube.com/t/terms"
+      "cite": "https://www.youtube.com/t/terms"
     },
     {
-      "tag": "Monetization",
-      "highlight": "right to monetize your Content",
-      "text": "YouTube says it has the right to monetize your content on the service, and this agreement does not entitle you to any payment.",
-      "cite": "YouTube Terms of Service · Licence to YouTube",
-      "sourceUrl": "https://www.youtube.com/t/terms"
+      "tag": "MONEY",
+      "highlight": "Monetizes your content",
+      "text": "Monetizes your content, and this agreement does not entitle you to payment.",
+      "cite": "https://www.youtube.com/t/terms"
     },
     {
-      "tag": "Analysis",
-      "highlight": "automated systems analyze uploaded content",
-      "text": "YouTube says automated systems analyze uploaded content to detect infringement, spam, malware, and illegal content.",
-      "cite": "YouTube Terms of Service · Uploading Content",
-      "sourceUrl": "https://www.youtube.com/t/terms"
+      "tag": "SCAN",
+      "highlight": "Automated systems analyze uploads",
+      "text": "Automated systems analyze uploads for infringement, spam, malware, and illegal content.",
+      "cite": "https://www.youtube.com/t/terms"
     },
     {
-      "tag": "Strikes",
-      "highlight": "permanent removal of your channel",
-      "text": "YouTube says Community Guidelines strikes can lead to the permanent removal of your channel, and it may suspend or terminate your access if it believes there is liability or harm.",
-      "cite": "YouTube Terms of Service · Community Guidelines Strikes + Terminations and Suspensions",
-      "sourceUrl": "https://www.youtube.com/t/terms"
+      "tag": "STRIKES",
+      "highlight": "permanently remove your channel",
+      "text": "Strikes can permanently remove your channel and suspend your access.",
+      "cite": "https://www.youtube.com/t/terms"
     }
   ]
 }

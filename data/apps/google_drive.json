@@ -1,40 +1,33 @@
 {
-  "id": "google_drive",
   "name": "Google Drive",
-  "websiteUrl": "https://drive.google.com/",
-  "termsUrl": "https://support.google.com/drive/answer/10375054?hl=en",
-  "icon": {
-    "file": "assets/app-logos/google_drive.jpg",
-    "sourceUrl": "https://workspace.google.com/products/drive/"
-  },
+  "slug": "google_drive",
+  "icon": "assets/app-logos/google_drive.jpg",
+  "terms": "https://support.google.com/drive/answer/10375054?hl=en",
+  "website": "https://drive.google.com/",
   "facts": [
     {
-      "tag": "Processing",
+      "tag": "CONTENT",
       "highlight": "uses your content",
-      "text": "Google says Drive uses your content for spam filtering, virus detection, malware protection, and file search.",
-      "cite": "Google Drive Help · How Google uses Drive data",
-      "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en"
+      "text": "Uses your content for spam filtering, malware checks, and file search.",
+      "cite": "https://support.google.com/drive/answer/10375054?hl=en"
     },
     {
-      "tag": "Search",
+      "tag": "SEARCH",
       "highlight": "stores Drive search queries",
-      "text": "Google says it stores Drive search queries so it can show recent searches and speed up search in Drive.",
-      "cite": "Google Drive Help · How Google uses Drive data",
-      "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en"
+      "text": "Stores Drive search queries.",
+      "cite": "https://support.google.com/drive/answer/10375054?hl=en"
     },
     {
-      "tag": "Admin logs",
-      "highlight": "review logs of actions Google took when accessing content",
-      "text": "For work or school accounts, Google says your organization can review logs of actions Google took when accessing your content.",
-      "cite": "Google Drive Help · How Google uses Drive data",
-      "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en"
+      "tag": "ADMIN",
+      "highlight": "review logs of actions Google took",
+      "text": "Lets work or school admins review logs of actions Google took on content.",
+      "cite": "https://support.google.com/drive/answer/10375054?hl=en"
     },
     {
-      "tag": "Analytics",
-      "highlight": "performance data and crash analytics",
-      "text": "Google says Drive also collects performance data and crash analytics to analyze issues, prevent abuse, and improve services.",
-      "cite": "Google Drive Help · How Google uses Drive data",
-      "sourceUrl": "https://support.google.com/drive/answer/10375054?hl=en"
+      "tag": "DOWNLOADS",
+      "highlight": "download your data and limit you from downloading it",
+      "text": "For work or school accounts, your organization can download your data and limit you from downloading it.",
+      "cite": "https://support.google.com/drive/answer/10375054?hl=en"
     }
   ]
 }

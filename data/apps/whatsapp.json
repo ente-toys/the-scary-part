@@ -1,40 +1,33 @@
 {
-  "id": "whatsapp",
   "name": "WhatsApp",
-  "websiteUrl": "https://www.whatsapp.com/",
-  "termsUrl": "https://www.whatsapp.com/legal/privacy-policy",
-  "icon": {
-    "file": "assets/app-logos/whatsapp.jpg",
-    "sourceUrl": "https://www.whatsapp.com/"
-  },
+  "slug": "whatsapp",
+  "icon": "assets/app-logos/whatsapp.jpg",
+  "terms": "https://www.whatsapp.com/legal/privacy-policy",
+  "website": "https://www.whatsapp.com/",
   "facts": [
     {
-      "tag": "Identity",
-      "highlight": "mobile phone number",
-      "text": "WhatsApp says you must provide your mobile phone number to create an account.",
-      "cite": "WhatsApp Privacy Policy · Information We Collect / Information You Provide",
-      "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy"
+      "tag": "REPORTS",
+      "highlight": "report your interactions and your messages",
+      "text": "If someone reports you, WhatsApp collects your interactions and your messages with them.",
+      "cite": "https://www.whatsapp.com/legal/privacy-policy"
     },
     {
-      "tag": "Location",
+      "tag": "LOCATION",
       "highlight": "estimate your general location",
-      "text": "Even if you never use live location, WhatsApp says it uses your IP address and phone number area code to estimate your general location.",
-      "cite": "WhatsApp Privacy Policy · Information We Collect / Location Information",
-      "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy"
+      "text": "Uses your IP address and phone number area code to estimate your general location.",
+      "cite": "https://www.whatsapp.com/legal/privacy-policy"
     },
     {
-      "tag": "Device",
+      "tag": "DEVICE",
       "highlight": "identifiers unique to Meta Company Products",
-      "text": "WhatsApp says it collects device details like battery level, signal strength, IP address, and identifiers unique to Meta Company Products tied to the same device or account.",
-      "cite": "WhatsApp Privacy Policy · Information We Collect / Device And Connection Information",
-      "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy"
+      "text": "Collects battery level, signal strength, IP address, and Meta-linked device identifiers.",
+      "cite": "https://www.whatsapp.com/legal/privacy-policy"
     },
     {
-      "tag": "Business",
-      "highlight": "send, store, read, manage, or otherwise process",
-      "text": "If you message a business, WhatsApp says third-party providers, including Meta, may be able to send, store, read, manage, or otherwise process those chats for that business.",
-      "cite": "WhatsApp Privacy Policy · Messaging Businesses",
-      "sourceUrl": "https://www.whatsapp.com/legal/privacy-policy"
+      "tag": "BUSINESS",
+      "highlight": "stored, read, managed, or otherwise processed",
+      "text": "Business chats may be stored, read, managed, or otherwise processed by third parties, including Meta.",
+      "cite": "https://www.whatsapp.com/legal/privacy-policy"
     }
   ]
 }

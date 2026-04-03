@@ -1,0 +1,33 @@
+{
+  "name": "Discord",
+  "slug": "discord",
+  "icon": "assets/app-logos/discord.jpg",
+  "terms": "https://discord.com/privacy",
+  "website": "https://discord.com/",
+  "facts": [
+    {
+      "tag": "MESSAGES",
+      "highlight": "review your content",
+      "text": "Reviews your content to enforce policies and improve services.",
+      "cite": "https://discord.com/privacy"
+    },
+    {
+      "tag": "USAGE",
+      "highlight": "how you interact and communicate",
+      "text": "Tracks how you interact, communicate, and use features.",
+      "cite": "https://discord.com/privacy"
+    },
+    {
+      "tag": "PARTNERS",
+      "highlight": "shares data with partners",
+      "text": "Shares data with service providers, vendors, and analytics partners.",
+      "cite": "https://discord.com/privacy"
+    },
+    {
+      "tag": "RETENTION",
+      "highlight": "backups or logs",
+      "text": "Some information can remain in backups or logs after deletion.",
+      "cite": "https://discord.com/privacy"
+    }
+  ]
+}

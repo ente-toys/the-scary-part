@@ -1,40 +1,33 @@
 {
-  "id": "gmail",
   "name": "Gmail",
-  "websiteUrl": "https://mail.google.com/",
-  "termsUrl": "https://support.google.com/mail/answer/10434152?hl=en",
-  "icon": {
-    "file": "assets/app-logos/gmail.jpg",
-    "sourceUrl": "https://workspace.google.com/products/gmail/"
-  },
+  "slug": "gmail",
+  "icon": "assets/app-logos/gmail.jpg",
+  "terms": "https://support.google.com/mail/answer/10434152?hl=en",
+  "website": "https://mail.google.com/",
   "facts": [
     {
-      "tag": "Search",
+      "tag": "SEARCH",
       "highlight": "stores your search queries",
-      "text": "Gmail says it stores your search queries so it can show recent searches.",
-      "cite": "Gmail Help · Control your search history",
-      "sourceUrl": "https://support.google.com/mail/answer/10434152?hl=en"
+      "text": "Stores your search queries.",
+      "cite": "https://support.google.com/mail/answer/10434152?hl=en"
     },
     {
-      "tag": "Audio",
+      "tag": "AUDIO",
       "highlight": "collects audio",
-      "text": "Gmail says it also collects audio when you use voice search.",
-      "cite": "Gmail Help · Control your search history",
-      "sourceUrl": "https://support.google.com/mail/answer/10434152?hl=en"
+      "text": "Collects audio when you use voice search.",
+      "cite": "https://support.google.com/mail/answer/10434152?hl=en"
     },
     {
-      "tag": "Inbox",
+      "tag": "CONTENT",
       "highlight": "your email content, chats, and video content",
-      "text": "With smart features on, Gmail says it uses your email content, chats, and video content for things like Smart Compose, package tracking, and inbox categories.",
-      "cite": "Gmail Help · Smart features in Gmail, Chat, and Meet",
-      "sourceUrl": "https://support.google.com/mail/answer/10434152?hl=en"
+      "text": "Uses your email content, chats, and video content for smart features.",
+      "cite": "https://support.google.com/mail/answer/10434152?hl=en"
     },
     {
-      "tag": "Cross-app",
-      "highlight": "smart features in other Google products",
-      "text": "Gmail says your data can also power smart features in other Google products, like showing restaurant reservations and travel plans in Maps and Assistant.",
-      "cite": "Gmail Help · Smart features in other Google products",
-      "sourceUrl": "https://support.google.com/mail/answer/10434152?hl=en"
+      "tag": "CROSS-APP",
+      "highlight": "other Google products",
+      "text": "Uses your Gmail data to power features in Maps, Assistant, and other Google products.",
+      "cite": "https://support.google.com/mail/answer/10434152?hl=en"
     }
   ]
 }
