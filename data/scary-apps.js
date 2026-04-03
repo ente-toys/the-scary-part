@@ -1,6 +1,6 @@
 // GENERATED FILE. Do not edit by hand.
 // Source of truth: data/apps/index.json and data/apps/*.json
-// Regenerate with: node codex/scripts/build-data.mjs
+// Regenerate with: node scripts/build-data.mjs
 window.SCARY_APPS = [
   {
     "id": "whatsapp",

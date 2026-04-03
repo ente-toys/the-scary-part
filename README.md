@@ -29,7 +29,7 @@ Open `index.html` directly in a browser.
 
 1. Edit or add files in `data/apps/`.
 2. Run:
-   - `node codex/scripts/build-data.mjs`
+   - `node scripts/build-data.mjs`
 3. Open `index.html` and verify the UI and export card.
 
 ## GitHub Pages

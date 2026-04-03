@@ -9,7 +9,7 @@ This site accepts app and website T&C submissions through pull requests.
 3. Fill in the app metadata, official terms link, icon path, and four fact rows.
 4. Add the new filename to `data/apps/index.json`.
 5. Regenerate the runtime bundle:
-   - `node codex/scripts/build-data.mjs`
+   - `node scripts/build-data.mjs`
 6. Open `index.html` and verify the app appears in the selector and the export card.
 
 ## Rules
