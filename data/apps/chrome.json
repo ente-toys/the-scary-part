@@ -1,0 +1,36 @@
+{
+  "id": "chrome",
+  "name": "Chrome",
+  "websiteUrl": "https://www.google.com/chrome/",
+  "termsUrl": "https://support.google.com/chrome/answer/14202510?hl=en",
+  "icon": {
+    "file": "assets/app-logos/chrome.jpg",
+    "sourceUrl": "https://www.google.com/chrome/"
+  },
+  "facts": [
+    {
+      "tag": "Sign-in",
+      "highlight": "automatically sign you in",
+      "text": "Chrome can automatically sign you in when you sign in to a Google service such as Gmail.",
+      "cite": "Chrome Help · Browser sign-in settings"
+    },
+    {
+      "tag": "Sync",
+      "highlight": "sync browser information directly to their Google Account",
+      "text": "Chrome says users can sync browser information directly to their Google Account.",
+      "cite": "Chrome Help · Browser sign-in settings"
+    },
+    {
+      "tag": "Linked",
+      "highlight": "linked with other Google services that share data",
+      "text": "Google says Chrome is one of the services that can be linked with other Google services that share data.",
+      "cite": "Google Help · About DMA & your linked services"
+    },
+    {
+      "tag": "Inference",
+      "highlight": "part of a wider Google service graph",
+      "text": "Inference: Chrome is not just a browser layer. It can become part of a wider Google service graph.",
+      "cite": "Based on official linked-services and sign-in help pages"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gmail",
+  "name": "Gmail",
+  "websiteUrl": "https://mail.google.com/",
+  "termsUrl": "https://support.google.com/mail/answer/10434152?hl=en",
+  "icon": {
+    "file": "assets/app-logos/gmail.jpg",
+    "sourceUrl": "https://workspace.google.com/products/gmail/"
+  },
+  "facts": [
+    {
+      "tag": "Search",
+      "highlight": "stores your search queries",
+      "text": "Gmail says it stores your search queries so it can show recent searches.",
+      "cite": "Gmail Help · Control your search history · lines 75-77"
+    },
+    {
+      "tag": "Audio",
+      "highlight": "collects audio",
+      "text": "Gmail says it also collects audio when you use voice search.",
+      "cite": "Gmail Help · Control your search history · lines 75-77"
+    },
+    {
+      "tag": "Content",
+      "highlight": "use your content and activity",
+      "text": "When smart features are on, Gmail can use your content and activity for Smart Compose and Smart Reply.",
+      "cite": "Gmail Help · Smart Features and Personalization · lines 65-69"
+    },
+    {
+      "tag": "Account",
+      "highlight": "suspend your access or delete your Google Account",
+      "text": "Google says it can suspend your access or delete your Google Account for material or repeated breaches.",
+      "cite": "Google Terms of Service · Suspending or terminating access · lines 318-324"
+    }
+  ]
+}

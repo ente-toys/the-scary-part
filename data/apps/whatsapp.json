@@ -1,0 +1,36 @@
+{
+  "id": "whatsapp",
+  "name": "WhatsApp",
+  "websiteUrl": "https://www.whatsapp.com/",
+  "termsUrl": "https://www.whatsapp.com/legal/privacy-policy",
+  "icon": {
+    "file": "assets/app-logos/whatsapp.jpg",
+    "sourceUrl": "https://www.whatsapp.com/"
+  },
+  "facts": [
+    {
+      "tag": "Identity",
+      "highlight": "mobile phone number",
+      "text": "WhatsApp says you must provide your mobile phone number to create an account.",
+      "cite": "WhatsApp Privacy Policy · Information We Collect / Information You Provide · lines 65-67"
+    },
+    {
+      "tag": "Contacts",
+      "highlight": "contacts and contact lists",
+      "text": "If you use contact-upload features, WhatsApp may collect your contacts and contact lists.",
+      "cite": "WhatsApp Privacy Policy · Information You Provide · lines 76-84"
+    },
+    {
+      "tag": "Messages",
+      "highlight": "up to 30 days",
+      "text": "Undelivered messages can stay encrypted on WhatsApp servers for up to 30 days.",
+      "cite": "WhatsApp Privacy Policy · Your Messages / Undelivered Messages · lines 72-75"
+    },
+    {
+      "tag": "Meta",
+      "highlight": "shares information with Meta Companies",
+      "text": "WhatsApp says it shares information with Meta Companies and may disable or suspend accounts for policy violations.",
+      "cite": "WhatsApp Privacy Policy line 50 + WhatsApp Terms of Service lines 69-70, 91-92"
+    }
+  ]
+}

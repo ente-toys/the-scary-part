@@ -1,0 +1,43 @@
+<svg width="112" height="88" viewBox="0 0 112 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g filter="url(#shadow)">
+    <rect x="47" y="9" width="35" height="54" rx="9" transform="rotate(8 47 9)" fill="#2F2F2F"/>
+    <rect x="24" y="14" width="43" height="60" rx="10" transform="rotate(-6 24 14)" fill="#F1EDE6"/>
+    <path d="M27.3945 18.5879C27.2112 17.563 27.8944 16.5836 28.9199 16.4023L63.3926 12.7695C64.4181 12.5883 65.3977 13.2713 65.5801 14.2969L66.2793 18.2461L28.0938 22.2715L27.3945 18.5879Z" fill="#191919"/>
+    <circle cx="33.625" cy="19.5664" r="1.55" transform="rotate(-6 33.625 19.5664)" fill="#D63B28"/>
+    <circle cx="39.0527" cy="18.9941" r="1.55" transform="rotate(-6 39.0527 18.9941)" fill="#6D6D6D"/>
+    <circle cx="44.4805" cy="18.4219" r="1.55" transform="rotate(-6 44.4805 18.4219)" fill="#6D6D6D"/>
+    <rect x="31.2852" y="29.4219" width="26" height="3.4" rx="1.7" transform="rotate(-6 31.2852 29.4219)" fill="#1D1D1D" fill-opacity="0.24"/>
+    <rect x="32.1211" y="37.1387" width="20" height="3.4" rx="1.7" transform="rotate(-6 32.1211 37.1387)" fill="#1D1D1D" fill-opacity="0.24"/>
+    <rect x="32.9551" y="44.8555" width="28" height="5.8" rx="2.9" transform="rotate(-6 32.9551 44.8555)" fill="#D63B28"/>
+    <rect x="33.7891" y="54.043" width="16" height="3.4" rx="1.7" transform="rotate(-6 33.7891 54.043)" fill="#1D1D1D" fill-opacity="0.24"/>
+    <rect x="34.625" y="61.7598" width="21" height="3.4" rx="1.7" transform="rotate(-6 34.625 61.7598)" fill="#1D1D1D" fill-opacity="0.24"/>
+  </g>
+
+  <g filter="url(#lensShadow)">
+    <circle cx="73.5" cy="54.5" r="14.5" fill="#201816" stroke="#D63B28" stroke-width="5"/>
+    <rect x="61.5" y="52" width="24" height="5" rx="2.5" fill="#D63B28"/>
+    <path d="M83.9355 65.0273L93.7832 74.875" stroke="#D63B28" stroke-width="6.4" stroke-linecap="round"/>
+    <path d="M67.666 46.9473C69.3782 45.9487 71.3694 45.377 73.4941 45.377C75.6189 45.377 77.6101 45.9487 79.3223 46.9473" stroke="#F1EDE6" stroke-opacity="0.22" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <defs>
+    <filter id="shadow" x="12.6504" y="2.03125" width="79.7852" height="81.2188" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="6"/>
+      <feGaussianBlur stdDeviation="5"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.34 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+    <filter id="lensShadow" x="50.5" y="35" width="48.4844" height="48.0762" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="4"/>
+      <feGaussianBlur stdDeviation="3"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.28 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+  </defs>
+</svg>

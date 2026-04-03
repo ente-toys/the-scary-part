@@ -1,0 +1,36 @@
+{
+  "id": "google_maps",
+  "name": "Google Maps",
+  "websiteUrl": "https://www.google.com/maps/",
+  "termsUrl": "https://www.google.com/help/terms_maps/",
+  "icon": {
+    "file": "assets/app-logos/google_maps.jpg",
+    "sourceUrl": "https://www.google.com/maps/"
+  },
+  "facts": [
+    {
+      "tag": "Risk",
+      "highlight": "you use Maps at your own risk",
+      "text": "Google says map data, traffic, and directions can differ from actual conditions, and you use Maps at your own risk.",
+      "cite": "Google Maps Additional Terms · Section 3 · line 39"
+    },
+    {
+      "tag": "Location",
+      "highlight": "GPS, IP address, nearby devices",
+      "text": "Google says it can use GPS, IP address, nearby devices, searches, and places you label like home or work to build location features.",
+      "cite": "Google Privacy Policy · Your location information · lines 141-153"
+    },
+    {
+      "tag": "Ads",
+      "highlight": "ads based on your location",
+      "text": "Google says your location information can be used for search results near you and ads based on your location.",
+      "cite": "Google Privacy Policy · Your location information · lines 141-153"
+    },
+    {
+      "tag": "Inference",
+      "highlight": "routine and movement profile",
+      "text": "Inference: home and work labels plus Timeline can turn Maps into a routine and movement profile.",
+      "cite": "Based on Google Privacy Policy lines 145-153"
+    }
+  ]
+}

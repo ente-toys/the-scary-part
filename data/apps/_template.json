@@ -1,0 +1,36 @@
+{
+  "id": "app-slug",
+  "name": "App Name",
+  "websiteUrl": "https://example.com/",
+  "termsUrl": "https://example.com/terms-or-privacy",
+  "icon": {
+    "file": "assets/app-logos/app-slug.jpg",
+    "sourceUrl": "https://example.com/icon-source"
+  },
+  "facts": [
+    {
+      "tag": "Short label",
+      "highlight": "key phrase to underline",
+      "text": "One short scary sentence written in plain English.",
+      "cite": "Exact citation, clause, or section reference."
+    },
+    {
+      "tag": "Short label",
+      "highlight": "key phrase to underline",
+      "text": "Second short scary sentence written in plain English.",
+      "cite": "Exact citation, clause, or section reference."
+    },
+    {
+      "tag": "Short label",
+      "highlight": "key phrase to underline",
+      "text": "Third short scary sentence written in plain English.",
+      "cite": "Exact citation, clause, or section reference."
+    },
+    {
+      "tag": "Short label",
+      "highlight": "key phrase to underline",
+      "text": "Fourth short scary sentence written in plain English.",
+      "cite": "Exact citation, clause, or section reference."
+    }
+  ]
+}

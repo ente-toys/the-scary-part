@@ -1,0 +1,36 @@
+{
+  "id": "google_drive",
+  "name": "Google Drive",
+  "websiteUrl": "https://drive.google.com/",
+  "termsUrl": "https://support.google.com/drive/answer/10375054?hl=en",
+  "icon": {
+    "file": "assets/app-logos/google_drive.jpg",
+    "sourceUrl": "https://workspace.google.com/products/drive/"
+  },
+  "facts": [
+    {
+      "tag": "Terms",
+      "highlight": "agreeing to Google Terms",
+      "text": "Google Drive says using Drive means agreeing to Google Terms, and work or school accounts may also be governed by an organization agreement.",
+      "cite": "Google Drive Terms of Service page"
+    },
+    {
+      "tag": "Processing",
+      "highlight": "uses your content",
+      "text": "Google says Drive uses your content for spam filtering, virus detection, malware protection, and file search.",
+      "cite": "Drive uses data to improve your experience"
+    },
+    {
+      "tag": "Search",
+      "highlight": "stores Drive search queries",
+      "text": "Google says it stores Drive search queries so it can show recent searches and speed up search in Drive.",
+      "cite": "Control your search history"
+    },
+    {
+      "tag": "Enforcement",
+      "highlight": "access can be blocked",
+      "text": "For work or school accounts, Google says shared files can be automatically evaluated and access can be blocked for safety or policy reasons.",
+      "cite": "Learn how we help keep Google Drive secure + Acceptable Use enforcement notes"
+    }
+  ]
+}

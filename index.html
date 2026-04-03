@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Scary Part</title>
+  <meta name="description" content="Read the sharpest parts of big-tech terms in one dark card." />
+  <link rel="icon" href="./assets/scarypart-icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <h1 class="hero-title">
+        <span>THE FINE PRINT</span>
+        <span>THEY <em>BURIED.</em></span>
+      </h1>
+      <img class="hero-icon" src="./assets/scarypart-icon.svg" alt="The Scary Part icon" />
+      <div class="toy-by">
+        <span>Toy by</span>
+        <a href="https://ente.com/?utm_source=scarypart" target="_blank" rel="noreferrer">ente</a>
+      </div>
+    </section>
+
+    <section class="card-wrap">
+      <div class="app-chip-panel">
+        <div class="top-app-rail-viewport">
+          <div id="top-app-rail" class="top-app-rail" aria-label="Apps"></div>
+        </div>
+      </div>
+
+      <article id="facts-card" class="facts-card"></article>
+    </section>
+
+    <section class="actions">
+      <button id="share-button" class="action-button action-button-secondary" type="button">
+        <span class="action-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <path d="M8.6 13.5l6.8 4"></path>
+            <path d="M15.4 6.5l-6.8 4"></path>
+          </svg>
+        </span>
+        <span class="action-label">SHARE</span>
+      </button>
+      <button id="download-button" class="action-button action-button-primary" type="button">
+        <span class="action-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v11"></path>
+            <path d="M8 10.5l4 4 4-4"></path>
+            <path d="M4 18.5h16"></path>
+          </svg>
+        </span>
+        <span class="action-label">DOWNLOAD</span>
+      </button>
+    </section>
+
+  </main>
+
+  <section class="ticker-shell ticker-shell-full" aria-label="Other apps">
+    <div id="ticker-track" class="ticker-track"></div>
+  </section>
+
+  <div id="share-card" class="share-card" aria-hidden="true"></div>
+
+  <script src="./data/scary-apps.js"></script>
+  <script src="./assets/html2canvas-pro.min.js"></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
