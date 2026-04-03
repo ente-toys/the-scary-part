@@ -7,26 +7,26 @@
   "facts": [
     {
       "tag": "RISK",
-      "highlight": "use Maps at your own risk",
-      "text": "Directions and traffic can be wrong. You use Maps at your own risk.",
+      "highlight": "you use Maps entirely at your own risk",
+      "text": "Google does not guarantee the accuracy of directions or traffic data. Any reliance on them is at your own risk.",
       "cite": "https://www.google.com/help/terms_maps/"
     },
     {
       "tag": "LOCATION",
-      "highlight": "GPS, sensor data, IP address, and places like home or work",
-      "text": "Uses GPS, sensor data, IP address, and home or work labels to estimate location.",
+      "highlight": "estimates your location from multiple signals",
+      "text": "Uses GPS, Wi-Fi, cell towers, IP address, and your saved home or work label to build a picture of where you are.",
       "cite": "https://policies.google.com/privacy?hl=en-US"
     },
     {
       "tag": "ADS",
-      "highlight": "ads based on your current location",
-      "text": "Uses your current location and labeled places to target ads.",
+      "highlight": "uses your location to target ads",
+      "text": "Your real-time location and saved places are used to show ads relevant to where you are or where you go.",
       "cite": "https://policies.google.com/technologies/location-data?hl=en-US"
     },
     {
       "tag": "NEARBY",
-      "highlight": "Wi-Fi, cell tower, and Bluetooth signals",
-      "text": "Uses nearby Wi-Fi, cell tower, and Bluetooth signals.",
+      "highlight": "detects nearby devices even without GPS",
+      "text": "Identifies your position using nearby Wi-Fi networks, Bluetooth signals, and cell tower data — even indoors.",
       "cite": "https://policies.google.com/privacy?hl=en-US"
     }
   ]

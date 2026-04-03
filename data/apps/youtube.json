@@ -7,26 +7,26 @@
   "facts": [
     {
       "tag": "LICENSE",
-      "highlight": "worldwide, royalty-free, transferable, sublicensable licence",
-      "text": "Uploading gives YouTube a worldwide, royalty-free, transferable, sublicensable licence to use your content.",
+      "highlight": "uploading grants YouTube a permanent global licence",
+      "text": "Uploading a video gives YouTube a worldwide, royalty-free licence to use, modify, and redistribute it — even after you delete it.",
       "cite": "https://www.youtube.com/t/terms"
     },
     {
       "tag": "MONEY",
-      "highlight": "Monetizes your content",
-      "text": "Monetizes your content, and this agreement does not entitle you to payment.",
+      "highlight": "YouTube can monetise your content without paying you",
+      "text": "YouTube may run ads on your videos. Unless you are in the Partner Programme, you receive no share of that revenue.",
       "cite": "https://www.youtube.com/t/terms"
     },
     {
       "tag": "SCAN",
-      "highlight": "Automated systems analyze uploads",
-      "text": "Automated systems analyze uploads for infringement, spam, malware, and illegal content.",
+      "highlight": "every upload is scanned automatically",
+      "text": "Automated systems analyse every upload for copyright violations, spam, malware, and potentially illegal content.",
       "cite": "https://www.youtube.com/t/terms"
     },
     {
       "tag": "STRIKES",
-      "highlight": "permanently remove your channel",
-      "text": "Strikes can permanently remove your channel and suspend your access.",
+      "highlight": "three strikes and your channel is gone permanently",
+      "text": "A third Community Guidelines strike results in permanent channel removal and suspension of all associated accounts.",
       "cite": "https://www.youtube.com/t/terms"
     }
   ]

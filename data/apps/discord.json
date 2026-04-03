@@ -7,26 +7,26 @@
   "facts": [
     {
       "tag": "MESSAGES",
-      "highlight": "review your content",
-      "text": "Reviews your content to enforce policies and improve services.",
+      "highlight": "may review your messages",
+      "text": "May review message content to enforce community guidelines and improve moderation systems.",
       "cite": "https://discord.com/privacy"
     },
     {
       "tag": "USAGE",
-      "highlight": "how you interact and communicate",
-      "text": "Tracks how you interact, communicate, and use features.",
+      "highlight": "logs how you use every feature",
+      "text": "Logs which features you use, who you talk to, and how often — to personalise your experience.",
       "cite": "https://discord.com/privacy"
     },
     {
       "tag": "PARTNERS",
-      "highlight": "shares data with partners",
-      "text": "Shares data with service providers, vendors, and analytics partners.",
+      "highlight": "shares data with third-party vendors",
+      "text": "Shares your data with service providers, analytics companies, and advertising partners.",
       "cite": "https://discord.com/privacy"
     },
     {
       "tag": "RETENTION",
-      "highlight": "backups or logs",
-      "text": "Some information can remain in backups or logs after deletion.",
+      "highlight": "data can persist after you delete it",
+      "text": "Even after deletion, some data may remain in system backups or server logs for a period of time.",
       "cite": "https://discord.com/privacy"
     }
   ]

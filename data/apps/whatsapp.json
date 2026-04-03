@@ -7,26 +7,26 @@
   "facts": [
     {
       "tag": "REPORTS",
-      "highlight": "report your interactions and your messages",
-      "text": "If someone reports you, WhatsApp collects your interactions and your messages with them.",
+      "highlight": "a report hands your messages to WhatsApp",
+      "text": "When someone reports you, WhatsApp may collect and review recent messages in that conversation.",
       "cite": "https://www.whatsapp.com/legal/privacy-policy"
     },
     {
       "tag": "LOCATION",
-      "highlight": "estimate your general location",
-      "text": "Uses your IP address and phone number area code to estimate your general location.",
+      "highlight": "infers your location without permission",
+      "text": "Estimates your general location from your IP address and phone number area code — no location permission needed.",
       "cite": "https://www.whatsapp.com/legal/privacy-policy"
     },
     {
       "tag": "DEVICE",
-      "highlight": "identifiers unique to Meta Company Products",
-      "text": "Collects battery level, signal strength, IP address, and Meta-linked device identifiers.",
+      "highlight": "links your device to your Meta identity",
+      "text": "Collects battery level, signal strength, IP address, and device identifiers shared across Meta's family of apps.",
       "cite": "https://www.whatsapp.com/legal/privacy-policy"
     },
     {
       "tag": "BUSINESS",
-      "highlight": "stored, read, managed, or otherwise processed",
-      "text": "Business chats may be stored, read, managed, or otherwise processed by third parties, including Meta.",
+      "highlight": "business chats may not stay private",
+      "text": "Messages with businesses may be stored and processed by third-party vendors — and by Meta — outside WhatsApp.",
       "cite": "https://www.whatsapp.com/legal/privacy-policy"
     }
   ]

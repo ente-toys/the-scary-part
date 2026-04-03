@@ -7,26 +7,26 @@
   "facts": [
     {
       "tag": "CONTENT",
-      "highlight": "uses your content",
-      "text": "Uses your content for spam filtering, malware checks, and file search.",
+      "highlight": "scans files you upload",
+      "text": "Scans uploaded files for spam, malware, and policy violations — including content you haven't shared.",
       "cite": "https://support.google.com/drive/answer/10375054?hl=en"
     },
     {
       "tag": "SEARCH",
-      "highlight": "stores Drive search queries",
-      "text": "Stores Drive search queries.",
+      "highlight": "saves what you search for inside Drive",
+      "text": "Stores your Drive search history and links it to your Google account.",
       "cite": "https://support.google.com/drive/answer/10375054?hl=en"
     },
     {
       "tag": "ADMIN",
-      "highlight": "review logs of actions Google took",
-      "text": "Lets work or school admins review logs of actions Google took on content.",
+      "highlight": "your employer can see Google's actions on your files",
+      "text": "For work or school accounts, admins can access logs of actions Google took on your stored content.",
       "cite": "https://support.google.com/drive/answer/10375054?hl=en"
     },
     {
       "tag": "DOWNLOADS",
-      "highlight": "download your data and limit you from downloading it",
-      "text": "For work or school accounts, your organization can download your data and limit you from downloading it.",
+      "highlight": "your organisation can restrict access to your own files",
+      "text": "On managed accounts, your organisation can download your files — and prevent you from downloading them.",
       "cite": "https://support.google.com/drive/answer/10375054?hl=en"
     }
   ]

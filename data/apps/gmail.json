@@ -7,26 +7,26 @@
   "facts": [
     {
       "tag": "SEARCH",
-      "highlight": "stores your search queries",
-      "text": "Stores your search queries.",
+      "highlight": "saves every search you run",
+      "text": "Stores your in-app search queries and associates them with your Google account.",
       "cite": "https://support.google.com/mail/answer/10434152?hl=en"
     },
     {
       "tag": "AUDIO",
-      "highlight": "collects audio",
-      "text": "Collects audio when you use voice search.",
+      "highlight": "records audio when you use voice search",
+      "text": "Collects and processes audio recordings when you use voice search features.",
       "cite": "https://support.google.com/mail/answer/10434152?hl=en"
     },
     {
       "tag": "CONTENT",
-      "highlight": "your email content, chats, and video content",
-      "text": "Uses your email content, chats, and video content for smart features.",
+      "highlight": "reads your emails to power smart features",
+      "text": "Scans email content, chats, and attachments to enable Smart Reply, Smart Compose, and spam detection.",
       "cite": "https://support.google.com/mail/answer/10434152?hl=en"
     },
     {
       "tag": "CROSS-APP",
-      "highlight": "other Google products",
-      "text": "Uses your Gmail data to power features in Maps, Assistant, and other Google products.",
+      "highlight": "your inbox data flows into other Google products",
+      "text": "Uses signals from your emails to personalise results in Google Maps, Search, and Assistant.",
       "cite": "https://support.google.com/mail/answer/10434152?hl=en"
     }
   ]
